@@ -19,7 +19,6 @@
 | Project | |
 | --- | --- |
 | [librewispr-app](https://github.com/librewispr-org/librewispr-app) | The application for GNU/Linux, macOS and Windows |
-| [librewispr-cli](https://github.com/librewispr-org/librewispr-cli) | Dictation and voice control in the terminal (in preparation) |
 | [librewispr-web](https://github.com/librewispr-org/librewispr-web) | The website |
 
 LibreWispr is released under the GNU General Public License, version 3 or later. You are free to run it, study it, change it and share it.
